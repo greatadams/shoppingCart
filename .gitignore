@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.env
+.vscode/
+dist/
+# image files (keep if you want them tracked)
+# Uncomment to ignore
+# image/
